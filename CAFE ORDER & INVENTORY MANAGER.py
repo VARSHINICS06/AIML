@@ -417,3 +417,127 @@ def run_tests():
 
 
 
+
+# OUTPUT
+# ========== CAFE MANAGEMENT SYSTEM ==========
+# 1. Display Menu
+# 2. Place Order
+# 3. View Inventory
+# 4. Add Stock
+# 5. Check Low Stock
+# 6. View Order History
+# 7. Exit
+
+# Enter your choice: 1
+
+# ========== CAFE MENU ==========
+# Coffee - Rs.80
+# Sandwich - Rs.120
+# Cake - Rs.100
+
+# ========== CAFE MANAGEMENT SYSTEM ==========
+# 1. Display Menu
+# 2. Place Order
+# 3. View Inventory
+# 4. Add Stock
+# 5. Check Low Stock
+# 6. View Order History
+# 7. Exit
+
+# Enter your choice: 2
+
+# ========== CAFE MENU ==========
+# Coffee - Rs.80
+# Sandwich - Rs.120
+# Cake - Rs.100
+
+# Enter food item: coffee
+# Enter quantity: 2
+
+# ========== CUSTOMER BILL ==========
+# Item: Coffee
+# Quantity: 2
+# Price: 80
+# Subtotal: Rs. 160
+# Discount: Rs. 0
+# Tax (5%): Rs. 8.0
+# Final Amount: Rs. 168.0
+
+# Order placed successfully!
+
+# ========== CAFE MANAGEMENT SYSTEM ==========
+# 1. Display Menu
+# 2. Place Order
+# 3. View Inventory
+# 4. Add Stock
+# 5. Check Low Stock
+# 6. View Order History
+# 7. Exit
+
+# Enter your choice: 3
+
+# ========== INVENTORY ==========
+# milk: 800
+# coffee: 470
+# bread: 50
+# cheese: 20
+# flour: 1000
+# sugar: 500
+
+# ========== CAFE MANAGEMENT SYSTEM ==========
+# 1. Display Menu
+# 2. Place Order
+# 3. View Inventory
+# 4. Add Stock
+# 5. Check Low Stock
+# 6. View Order History
+# 7. Exit
+
+# Enter your choice: 4
+# Enter ingredient name: sugar
+# Enter quantity to add: 2
+# sugar stock updated successfully!
+
+# ========== CAFE MANAGEMENT SYSTEM ==========
+# 1. Display Menu
+# 2. Place Order
+# 3. View Inventory
+# 4. Add Stock
+# 5. Check Low Stock
+# 6. View Order History
+# 7. Exit
+
+# Enter your choice: 5
+
+# ========== LOW STOCK ALERT ==========
+# WARNING! bread stock is LOW: 50
+# WARNING! cheese stock is LOW: 20
+
+# ========== CAFE MANAGEMENT SYSTEM ==========
+# 1. Display Menu
+# 2. Place Order
+# 3. View Inventory
+# 4. Add Stock
+# 5. Check Low Stock
+# 6. View Order History
+# 7. Exit
+
+# Enter your choice: 6
+
+# ========== ORDER HISTORY ==========
+# Coffee | Quantity: 2 | Total: Rs.168.00
+
+# ========== CAFE MANAGEMENT SYSTEM ==========
+# 1. Display Menu
+# 2. Place Order
+# 3. View Inventory
+# 4. Add Stock
+# 5. Check Low Stock
+# 6. View Order History
+# 7. Exit
+
+# Enter your choice: 7
+# Thank you for visiting our cafe!
+
+
+
